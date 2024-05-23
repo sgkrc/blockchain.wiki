@@ -1,4 +1,4 @@
-Blockchain Trilemma
--Security
--Scalability
--Decentralisation
+Blockchain Trilemma<br>
+-Security<br>
+-Scalability<br>
+-Decentralisation<br>
